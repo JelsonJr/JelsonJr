@@ -1,35 +1,31 @@
-<h1 align="center">Olá! Me chamo Jelson, seja bem-vindo(a) ao meu perfil!</h1>
+<h1 align="center">Jelson Rodrigues</h1>
 
-<section align="center">
-  <img  alt="Jelson-Olá" height="20%" width="50%" src="https://media.discordapp.net/attachments/881675315439611924/882758897700569098/Webp.net-gifmaker.gif?width=453&height=453">
-  <br>
- <div>
-    <a href="https://www.linkedin.com/in/jelson-rodrigues-53333a229?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" target="_blank">
-      <img alt="Icon para LinkedIn" height="5%" width="10%" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
-    </a>
-    <a href="https://jelson-dev.vercel.app" target="_blank">
-      <img alt="Icon para meu website" height="5%" width="10%" src="https://img.shields.io/badge/website-000000?style=for-the-badge&logo=About.me&logoColor=white">
-    </a>
-    <a href="https://www.instagram.com/rodrigues_jelsonjr" target="_blank">
-      <img alt="Icon para meu instagram" height="5%" width="10%" src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white">
-    </a>
-  </div>
-</section>
-
-  - Sou estudante de Eng. Software - [**_UEPG_**](https://www.uepg.br/) 🧑🏽‍🎓
-  - Desenvolvedor FullStack - [**_DevHero_**](https://www.devhero.app/) 👨🏻‍💻
-  - Fique à vontade para ver os meus projetos! 📚
-
-## Dados e Status (Github):
-<div align="center">
-  <a href="https://github.com/JelsonJr">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=JelsonJr&show_icons=true&theme=dracula&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JelsonJr&layout=compact&langs_count=7&theme=dracula"/>
-</div>
-
-## Linguagens, Frameworks e Skills:
 <p align="center">
-  <a href="https://jelson-dev.vercel.app" target="_blank">
-    <img src="https://skillicons.dev/icons?i=java,kotlin,maven,spring,c,cpp,js,ts,nodejs,react,vue,nginx,git,github,docker,linux,mongodb,mysql&perline=6" alt="Icon de linguagens, frameworks e skills que domino" />
-  </a>
+  <b>Desenvolvedor Full Stack</b><br>
+  TypeScript · Node.js · Vue.js · React · AWS · Java/Spring Boot
 </p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/jelsonrodrigues/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:jelson.rodrigues.junior@gmail.com"><img src="https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"></a>
+</p>
+
+## Sobre mim
+
+Desenvolvo sistemas web há 4 anos, do frontend ao back-end. Hoje trabalho na [DevHero](https://www.devhero.app/) no **Leve.app**, um ERP, com Vue.js e TypeScript no frontend e back-end serverless na AWS (Lambda, API Gateway, DynamoDB, S3). Antes, na BestUse, trabalhei com sistemas de envio de mensagens via WhatsApp, integrações por APIs e webhooks e microsserviços.
+
+Sou bacharel em Engenharia de Software pela [UEPG](https://www.uepg.br/). No TCC, estudei o uso de **MCP (Model Context Protocol)** para apoiar atividades de desenvolvimento de software.
+
+## Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,nodejs,vue,react,java,kotlin,spring,aws,docker,postgres,mysql,mongodb,nginx,git,linux&perline=8" alt="TypeScript, JavaScript, Node.js, Vue.js, React, Java, Kotlin, Spring, AWS, Docker, PostgreSQL, MySQL, MongoDB, Nginx, Git, Linux">
+</p>
+
+## Projetos em destaque
+
+| Projeto | O que é | Stack |
+| --- | --- | --- |
+| [Caderno de Compras](https://github.com/JelsonJr/caderno-de-compras) | Web app mobile-first, em produção, que compara ofertas pelo custo total | Node.js, TypeScript, Fastify, MySQL, htmx |
+| [Operação Retrolaser](https://github.com/JelsonJr/OperacaoRetrolaser) | Jogo 2D com game loop próprio, raycasting e fog of war, com instaladores para Windows e Linux | Java, Java 2D |
+| [Encurtador de Link](https://github.com/JelsonJr/encurtador-de-link) | API serverless para encurtar e redirecionar URLs | Node.js, AWS Lambda, API Gateway, Serverless Framework, MongoDB |
