@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://jelsonrodrigues.com.br"><img src="https://img.shields.io/badge/Portf%C3%B3lio-jelsonrodrigues.com.br-FFD23F?style=for-the-badge&labelColor=111318" alt="Portfólio: jelsonrodrigues.com.br"></a>
+ <a href="https://jelsonrodrigues.com.br"><img src="https://img.shields.io/badge/Portf%C3%B3lio-FFD23F?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTExMzE4IiBzdHJva2Utd2lkdGg9IjIuNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIj48Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSI5Ii8%2BPHBhdGggZD0iTTMgMTJoMThNMTIgM2ExNCAxNCAwIDAgMSAwIDE4TTEyIDNhMTQgMTQgMCAwIDAgMCAxOCIvPjwvc3ZnPg%3D%3D" alt="Portfólio: jelsonrodrigues.com.br"></a>
   <a href="https://www.linkedin.com/in/jelsonrodrigues/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:jelson.rodrigues.junior@gmail.com"><img src="https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"></a>
 </p>
