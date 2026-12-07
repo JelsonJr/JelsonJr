@@ -6,6 +6,7 @@
 </p>
 
 <p align="center">
+  <a href="https://jelsonrodrigues.com.br"><img src="https://img.shields.io/badge/Portf%C3%B3lio-jelsonrodrigues.com.br-FFD23F?style=for-the-badge&labelColor=111318" alt="Portfólio: jelsonrodrigues.com.br"></a>
   <a href="https://www.linkedin.com/in/jelsonrodrigues/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:jelson.rodrigues.junior@gmail.com"><img src="https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"></a>
 </p>
@@ -15,6 +16,8 @@
 Desenvolvo sistemas web há 4 anos, do frontend ao back-end. Hoje trabalho na [DevHero](https://www.devhero.app/) no **Leve.app**, um ERP, com Vue.js e TypeScript no frontend e back-end serverless na AWS (Lambda, API Gateway, DynamoDB, S3). Antes, na BestUse, trabalhei com sistemas de envio de mensagens via WhatsApp, integrações por APIs e webhooks e microsserviços.
 
 Sou bacharel em Engenharia de Software pela [UEPG](https://www.uepg.br/). No TCC, estudei o uso de **MCP (Model Context Protocol)** para apoiar atividades de desenvolvimento de software.
+
+Projetos, experiência e contato em [jelsonrodrigues.com.br](https://jelsonrodrigues.com.br).
 
 ## Stack
 
