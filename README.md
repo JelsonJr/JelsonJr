@@ -32,3 +32,4 @@ Projetos, experiência e contato em [jelsonrodrigues.com.br](https://jelsonrodri
 | [Caderno de Compras](https://github.com/JelsonJr/caderno-de-compras) | Web app mobile-first, em produção, que compara ofertas pelo custo total | Node.js, TypeScript, Fastify, MySQL, htmx |
 | [Operação Retrolaser](https://github.com/JelsonJr/OperacaoRetrolaser) | Jogo 2D com game loop próprio, raycasting e fog of war, com instaladores para Windows e Linux | Java, Java 2D |
 | [Encurtador de Link](https://github.com/JelsonJr/encurtador-de-link) | API serverless para encurtar e redirecionar URLs | Node.js, AWS Lambda, API Gateway, Serverless Framework, MongoDB |
+| [Snake Game](https://github.com/JelsonJr/SnakeGame) | Snake Game criado em C++ com sprites próprios | C++ (20), SFML (3.1) |
